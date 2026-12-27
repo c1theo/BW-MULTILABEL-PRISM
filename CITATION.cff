@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: If you use BW-MULTILABEL-PRISM in research or production, please cite this work.
+title: "BW-MULTILABEL-PRISM: Two-Stage Residual-Offset Cross-Label Correlation Meta-Stacking and Angelopoulos (ICLR 2024) Conformal Risk Control Across Eight Official OpenML/MULAN Benchmarks"
+authors:
+  - family-names: Coleman
+    given-names: Theo
+    affiliation: BespokeWorks AI Ltd
+date-released: 2026-12-27
+version: 1.0.0
+license: MIT
+repository-code: https://github.com/c1theo/BW-MULTILABEL-PRISM
+url: https://bespokeworks.ai
